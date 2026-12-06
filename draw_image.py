@@ -858,7 +858,7 @@ HEROES = [
     dict(n=2, place="FUJAIRAH, UAE", field="CONFLICT", region="MIDDLE EAST",
          cert="CONFIRMED", title="Tanker hit off Fujairah",
          sub="Desh Viraat struck 04:56 UTC; 33 crew safe",
-         why="Second tanker attacked in two days. Hit by unknown projectile at 04:56 UTC; all 33 crew safe.",
+         why="Four tankers hit in two days. One crew killed; Desh Viraat hit 04:56 UTC, 33 crew safe.",
          src="UKMTO · Reuters · AFP"),
     dict(n=3, place="FUJIAN, CHINA", field="DISASTER", region="ASIA",
          cert="CONFIRMED", title="Tunnel fire kills 26",
@@ -874,7 +874,7 @@ PANELS = [
          src="CNN · AP · Reuters · USA Today"),
     dict(n=5, place="BANJUL, GAMBIA", field="POLITICS", region="AFRICA",
          cert="CONFIRMED", title="Gambia votes with marbles",
-         sub="1,146,474 voters; Barrow seeks third term. Only marble ballot in the world; seven candidates.",
+         sub="Barrow wins third term, 39.25% of vote. 1,146,474 voters; only marble ballot in the world.",
          src="Reuters · AP · Afrikeye"),
     dict(n=6, place="GAZA", field="HUMANITARIAN", region="MIDDLE EAST",
          cert="CONFIRMED", title="Floods swamp Gaza camps",
@@ -904,7 +904,7 @@ PANELS = [
 
 # supporters: (num, place, cert, sentence, source)
 SUPPORTERS = [
-    (12, "WASHINGTON", "REPORTED", "deal off", "Nexus"),
+    (12, "BEIJING", "CONFIRMED", "Tianwen-2 samples asteroid", "CNSA"),
     (13, "ABU DHABI", "REPORTED", "talks fail", "Nexus"),
     (14, "MOSCOW", "REPORTED", "summons", "One Turn"),
     (15, "ZAPORIZHZHIA", "CONFIRMED", "local truce begins", "TASS"),
@@ -933,7 +933,7 @@ SUPPORTERS = [
     (38, "UK", "CONFIRMED", "heart surgeon sacked over 7 deaths", "BBC"),
     (39, "UK", "CONFIRMED", "pension sites back online", "BBC"),
     (40, "WASHINGTON", "REPORTED", "cuts", "Medium"),
-    (41, "USA", "REPORTED", "pandemic gaps", "Medium"),
+    (41, "KYIV", "CONFIRMED", "Russia hits Kaniv dam; 12+ dead", "Reuters"),
 ]
 
 PINS = ["REKO DIQ", "FUJAIRAH", "FUJIAN", "FORT HOOD", "BANJUL", "GAZA",
